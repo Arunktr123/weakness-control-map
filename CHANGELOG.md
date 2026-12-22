@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 (2026-12-22)
+
+- Packaging change requested by the plugin directory. No content or behaviour changes.
+
 ## 1.0.3 (2026-11-18)
 
 - Documentation brought in line with the Anthropic Software Directory Policy: example prompts, troubleshooting, support
@@ -14,7 +18,7 @@
 
 - The public edition is now script-free (Markdown, JSON and text files only), as the plugin directory requires of
   publishers that are not Verified organizations. The agent finds a record by searching the bundled data with its
-  built-in search tool; a lookup returns one record of about 100 tokens. Icon converted to PNG. Mappings unchanged.
+  built-in search tool; a lookup returns one record of about 100 tokens. Mappings unchanged.
 
 ## 1.0.0 (2026-11-17)
 
