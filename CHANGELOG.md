@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6 (2026-12-22)
+
+- The package now contains text files only, as the plugin directory requires. No content or behaviour changes.
+
 ## 1.0.5 (2026-12-22)
 
 - Smaller package to meet the plugin directory's 500 KiB text limit. The mappings, evidence codes and rationales are
