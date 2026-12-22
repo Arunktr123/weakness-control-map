@@ -6,7 +6,6 @@
   "SSDF": "SP 800-218 v1.1 (2022)",
   "CWE": "5.0",
   "CAPEC": "3.9",
-  "ATT&CK->800-53": "CTID Mappings Explorer, ATT&CK 16.1 (updated 04/16/2025)",
   "CAPEC->ATT&CK": "CAPEC 3.9 taxonomy mappings (historical, ATT&CK 12.0)"
  },
  "rules_version": "rules-v2",

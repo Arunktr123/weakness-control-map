@@ -29,7 +29,7 @@
 {"id":"CAPEC-30","n":"Hijacking a Privileged Thread of Execution","ab":"Standard","st":"Draft","sv":"Very High","K":["CWE-270"],"A":["T1055.003"],"N":[],"S":[]}
 {"id":"CAPEC-31","n":"Accessing/Intercepting/Modifying HTTP Cookies","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-113","CWE-20","CWE-302","CWE-311","CWE-315","CWE-384","CWE-472","CWE-539","CWE-565","CWE-602","CWE-642"],"A":["T1539"],"N":[],"S":[]}
 {"id":"CAPEC-32","n":"XSS Through HTTP Query Strings","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-80"],"A":[],"N":[],"S":[]}
-{"id":"CAPEC-33","n":"HTTP Request Smuggling","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-444"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-33","n":"HTTP Request Smuggling","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-444"],"A":[],"N":[],"S":[],"aka":["HTTP Desync"]}
 {"id":"CAPEC-34","n":"HTTP Response Splitting","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-113","CWE-138","CWE-436","CWE-74"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-35","n":"Leverage Executable Code in Non-Executable Files","ab":"Detailed","st":"Draft","sv":"Very High","K":["CWE-270","CWE-272","CWE-282","CWE-59","CWE-94","CWE-95","CWE-96","CWE-97"],"A":["T1027.009","T1564.009"],"N":[],"S":[]}
 {"id":"CAPEC-36","n":"Using Unpublished Interfaces or Functionality","ab":"Standard","st":"Draft","sv":"High","K":["CWE-1242","CWE-306","CWE-693","CWE-695"],"A":[],"N":[["AC-3","m","iu"],["CM-7","m","iu"],["IA-9","m","iu"],["SA-15(5)","m","iu"],["SA-4(9)","g","iu"]],"S":[]}
@@ -57,7 +57,7 @@
 {"id":"CAPEC-59","n":"Session Credential Falsification through Prediction","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-200","CWE-285","CWE-290","CWE-330","CWE-331","CWE-346","CWE-384","CWE-488","CWE-539","CWE-6","CWE-693"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-60","n":"Reusing Session IDs (aka Session Replay)","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-200","CWE-285","CWE-290","CWE-294","CWE-346","CWE-384","CWE-488","CWE-539","CWE-664","CWE-732"],"A":["T1134.001","T1550.004"],"N":[],"S":[]}
 {"id":"CAPEC-61","n":"Session Fixation","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-384","CWE-664","CWE-732"],"A":[],"N":[],"S":[]}
-{"id":"CAPEC-62","n":"Cross Site Request Forgery","ab":"Standard","st":"Draft","sv":"Very High","K":["CWE-1275","CWE-306","CWE-352","CWE-664","CWE-732"],"A":[],"N":[["IA-11","m","iu"],["SC-23","m","iu"]],"S":[["PW.1.3","m","iu"]]}
+{"id":"CAPEC-62","n":"Cross Site Request Forgery","ab":"Standard","st":"Draft","sv":"Very High","K":["CWE-1275","CWE-306","CWE-352","CWE-664","CWE-732"],"A":[],"N":[["IA-11","m","iu"],["SC-23","m","iu"]],"S":[["PW.1.3","m","iu"]],"aka":["Session Riding"]}
 {"id":"CAPEC-63","n":"Cross-Site Scripting (XSS)","ab":"Standard","st":"Draft","sv":"Very High","K":["CWE-20","CWE-79"],"A":[],"N":[["SC-18","m","iu"],["SI-10","m","iu"],["SI-10(6)","m","iu"],["SI-15","m","iu"]],"S":[["PW.5.1","m","iu"]]}
 {"id":"CAPEC-64","n":"Using Slashes and URL Encoding Combined to Bypass Validation Logic","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-172","CWE-173","CWE-177","CWE-20","CWE-22","CWE-697","CWE-707","CWE-73","CWE-74"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-65","n":"Sniff Application Code","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-311","CWE-318","CWE-319","CWE-693"],"A":["T1040"],"N":[],"S":[]}
@@ -87,7 +87,7 @@
 {"id":"CAPEC-90","n":"Reflection Attack in Authentication Protocol","ab":"Standard","st":"Draft","sv":"High","K":["CWE-301","CWE-303"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-92","n":"Forced Integer Overflow","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-120","CWE-122","CWE-128","CWE-190","CWE-196","CWE-680","CWE-697"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-93","n":"Log Injection-Tampering-Forging","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-117","CWE-150","CWE-75"],"A":[],"N":[],"S":[]}
-{"id":"CAPEC-94","n":"Adversary in the Middle (AiTM)","ab":"Meta","st":"Stable","sv":"Very High","K":["CWE-287","CWE-290","CWE-294","CWE-300","CWE-593"],"A":["T1557"],"N":[["SC-17","m","iu"],["SC-23","m","iu"],["SC-23(5)","m","iu"],["SC-8(1)","m","iu"]],"S":[]}
+{"id":"CAPEC-94","n":"Adversary in the Middle (AiTM)","ab":"Meta","st":"Stable","sv":"Very High","K":["CWE-287","CWE-290","CWE-294","CWE-300","CWE-593"],"A":["T1557"],"N":[["SC-17","m","iu"],["SC-23","m","iu"],["SC-23(5)","m","iu"],["SC-8(1)","m","iu"]],"S":[],"aka":["Man-in-the-Middle / MITM","Person-in-the-Middle / PiTM","Monkey-in-the-Middle","Monster-in-the-Middle","On-path Attacker"]}
 {"id":"CAPEC-95","n":"WSDL Scanning","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-538"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-96","n":"Block Access to Libraries","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-589"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-97","n":"Cryptanalysis","ab":"Standard","st":"Draft","sv":"Very High","K":["CWE-1204","CWE-1240","CWE-1241","CWE-1279","CWE-327"],"A":[],"N":[],"S":[]}
@@ -115,7 +115,7 @@
 {"id":"CAPEC-123","n":"Buffer Manipulation","ab":"Meta","st":"Draft","sv":"Very High","K":["CWE-119"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-124","n":"Shared Resource Manipulation","ab":"Meta","st":"Draft","sv":"Medium","K":["CWE-1189","CWE-1331"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-125","n":"Flooding","ab":"Meta","st":"Stable","sv":"Medium","K":["CWE-404","CWE-770"],"A":["T1498.001","T1499"],"N":[["SC-5","m","iu"],["SC-5(2)","m","iu"],["SC-5(3)","d","iu"]],"S":[]}
-{"id":"CAPEC-126","n":"Path Traversal","ab":"Standard","st":"Draft","sv":"Very High","K":["CWE-22"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-126","n":"Path Traversal","ab":"Standard","st":"Draft","sv":"Very High","K":["CWE-22"],"A":[],"N":[],"S":[],"aka":["Directory Traversal"]}
 {"id":"CAPEC-127","n":"Directory Indexing","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-276","CWE-285","CWE-288","CWE-424","CWE-425","CWE-693","CWE-732"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-128","n":"Integer Attacks","ab":"Standard","st":"Draft","sv":"Medium","K":["CWE-682"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-129","n":"Pointer Manipulation","ab":"Meta","st":"Draft","sv":"Medium","K":["CWE-682","CWE-822","CWE-823"],"A":[],"N":[],"S":[]}
@@ -151,7 +151,7 @@
 {"id":"CAPEC-161","n":"Infrastructure Manipulation","ab":"Meta","st":"Draft","sv":"High","K":["CWE-923"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-162","n":"Manipulating Hidden Fields","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-602"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-163","n":"Spear Phishing","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-451"],"A":["T1566.001","T1566.002","T1566.003","T1598.001","T1598.002","T1598.003"],"N":[],"S":[]}
-{"id":"CAPEC-164","n":"Mobile Phishing","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-451"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-164","n":"Mobile Phishing","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-451"],"A":[],"N":[],"S":[],"aka":["Smishing","MobPhishing"]}
 {"id":"CAPEC-165","n":"File Manipulation","ab":"Meta","st":"Draft","sv":"Medium","A":["T1036.003"],"N":[],"S":[]}
 {"id":"CAPEC-166","n":"Force the System to Reset Values","ab":"Standard","st":"Draft","sv":"Medium","K":["CWE-1221","CWE-1232","CWE-306"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-167","n":"White Box Reverse Engineering","ab":"Standard","st":"Draft","sv":"Medium","K":["CWE-1323"],"A":[],"N":[],"S":[]}
@@ -182,7 +182,7 @@
 {"id":"CAPEC-194","n":"Fake the Source of Data","ab":"Standard","st":"Stable","sv":"Medium","K":["CWE-287"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-195","n":"Principal Spoof","ab":"Standard","st":"Draft","sv":"Medium","A":[],"N":[],"S":[]}
 {"id":"CAPEC-196","n":"Session Credential Falsification through Forging","ab":"Standard","st":"Draft","sv":"Medium","K":["CWE-384","CWE-664"],"A":["T1134.002","T1134.003","T1606"],"N":[],"S":[]}
-{"id":"CAPEC-197","n":"Exponential Data Expansion","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-770","CWE-776"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-197","n":"Exponential Data Expansion","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-770","CWE-776"],"A":[],"N":[],"S":[],"aka":["Billion Laughs Attack","XML Bomb","XML Entity Expansion (XEE)"]}
 {"id":"CAPEC-198","n":"XSS Targeting Error Pages","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-81"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-199","n":"XSS Using Alternate Syntax","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-87"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-200","n":"Removal of filters: Input filters, output filters, data masking","ab":"Detailed","st":"Draft","sv":"Medium","A":[],"N":[],"S":[]}
@@ -208,8 +208,8 @@
 {"id":"CAPEC-227","n":"Sustained Client Engagement","ab":"Meta","st":"Draft","sv":null,"K":["CWE-400"],"A":["T1499"],"N":[],"S":[]}
 {"id":"CAPEC-228","n":"DTD Injection","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-829"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-229","n":"Serialized Data Parameter Blowup","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-770"],"A":[],"N":[],"S":[]}
-{"id":"CAPEC-230","n":"Serialized Data with Nested Payloads","ab":"Standard","st":"Draft","sv":"High","K":["CWE-112","CWE-20","CWE-674","CWE-770"],"A":[],"N":[["AC-4(5)","m","iu"],["SC-6","m","iu"],["SI-10","m","iu"]],"S":[]}
-{"id":"CAPEC-231","n":"Oversized Serialized Data Payloads","ab":"Standard","st":"Draft","sv":"High","K":["CWE-112","CWE-20","CWE-674","CWE-770"],"A":[],"N":[["SC-5","m","iu"],["SC-6","m","iu"],["SI-10","m","iu"]],"S":[]}
+{"id":"CAPEC-230","n":"Serialized Data with Nested Payloads","ab":"Standard","st":"Draft","sv":"High","K":["CWE-112","CWE-20","CWE-674","CWE-770"],"A":[],"N":[["AC-4(5)","m","iu"],["SC-6","m","iu"],["SI-10","m","iu"]],"S":[],"aka":["XML Denial of Service (XML DoS)"]}
+{"id":"CAPEC-231","n":"Oversized Serialized Data Payloads","ab":"Standard","st":"Draft","sv":"High","K":["CWE-112","CWE-20","CWE-674","CWE-770"],"A":[],"N":[["SC-5","m","iu"],["SC-6","m","iu"],["SI-10","m","iu"]],"S":[],"aka":["XML Denial of Service (XML DoS)"]}
 {"id":"CAPEC-233","n":"Privilege Escalation","ab":"Meta","st":"Draft","sv":null,"K":["CWE-1264","CWE-1311","CWE-269"],"A":["T1548"],"N":[],"S":[]}
 {"id":"CAPEC-234","n":"Hijacking a privileged process","ab":"Standard","st":"Draft","sv":"Medium","K":["CWE-648","CWE-732"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-237","n":"Escaping a Sandbox by Calling Code in Another Language","ab":"Detailed","st":"Draft","sv":"Very High","K":["CWE-693"],"A":[],"N":[],"S":[]}
@@ -232,7 +232,7 @@
 {"id":"CAPEC-270","n":"Modification of Registry Run Keys","ab":"Detailed","st":"Stable","sv":"Medium","K":["CWE-15"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-271","n":"Schema Poisoning","ab":"Standard","st":"Draft","sv":"High","K":["CWE-15"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-272","n":"Protocol Manipulation","ab":"Meta","st":"Draft","sv":"Medium","A":[],"N":[],"S":[]}
-{"id":"CAPEC-273","n":"HTTP Response Smuggling","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-436","CWE-444","CWE-74"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-273","n":"HTTP Response Smuggling","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-436","CWE-444","CWE-74"],"A":[],"N":[],"S":[],"aka":["HTTP Desync"]}
 {"id":"CAPEC-274","n":"HTTP Verb Tampering","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-302","CWE-654"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-275","n":"DNS Rebinding","ab":"Detailed","st":"Draft","sv":"Very High","K":["CWE-350"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-276","n":"Inter-component Protocol Manipulation","ab":"Standard","st":"Draft","sv":null,"K":["CWE-707"],"A":[],"N":[],"S":[]}
@@ -367,7 +367,7 @@
 {"id":"CAPEC-488","n":"HTTP Flood","ab":"Standard","st":"Draft","sv":null,"K":["CWE-770"],"A":["T1499.002"],"N":[],"S":[]}
 {"id":"CAPEC-489","n":"SSL Flood","ab":"Standard","st":"Draft","sv":null,"K":["CWE-770"],"A":["T1499.002"],"N":[],"S":[]}
 {"id":"CAPEC-490","n":"Amplification","ab":"Standard","st":"Draft","sv":null,"K":["CWE-770"],"A":["T1498.002"],"N":[],"S":[]}
-{"id":"CAPEC-491","n":"Quadratic Data Expansion","ab":"Detailed","st":"Draft","sv":null,"K":["CWE-770"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-491","n":"Quadratic Data Expansion","ab":"Detailed","st":"Draft","sv":null,"K":["CWE-770"],"A":[],"N":[],"S":[],"aka":["XML Entity Expansion (XEE)"]}
 {"id":"CAPEC-492","n":"Regular Expression Exponential Blowup","ab":"Standard","st":"Draft","sv":null,"K":["CWE-1333","CWE-400"],"A":[],"N":[["SC-6","m","iu"],["SA-11(1)","d","iu"],["SA-11(8)","d","iu"]],"S":[["PW.5.1","m","iu"]]}
 {"id":"CAPEC-493","n":"SOAP Array Blowup","ab":"Standard","st":"Draft","sv":null,"K":["CWE-770"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-494","n":"TCP Fragmentation","ab":"Standard","st":"Draft","sv":null,"K":["CWE-404","CWE-770"],"A":[],"N":[["SC-7","m","iu"],["SC-7(17)","m","iu"],["SI-4","d","iu"]],"S":[]}
@@ -397,7 +397,7 @@
 {"id":"CAPEC-522","n":"Malicious Hardware Component Replacement","ab":"Standard","st":"Draft","sv":"High","A":["T1195.003"],"N":[],"S":[]}
 {"id":"CAPEC-523","n":"Malicious Software Implanted","ab":"Standard","st":"Draft","sv":"High","A":["T1195.002"],"N":[],"S":[]}
 {"id":"CAPEC-524","n":"Rogue Integration Procedures","ab":"Standard","st":"Draft","sv":"High","A":[],"N":[],"S":[]}
-{"id":"CAPEC-528","n":"XML Flood","ab":"Standard","st":"Draft","sv":"Medium","K":["CWE-770"],"A":["T1498.001","T1499.002"],"N":[],"S":[]}
+{"id":"CAPEC-528","n":"XML Flood","ab":"Standard","st":"Draft","sv":"Medium","K":["CWE-770"],"A":["T1498.001","T1499.002"],"N":[],"S":[],"aka":["XML Denial of Service (XML DoS)"]}
 {"id":"CAPEC-529","n":"Malware-Directed Internal Reconnaissance","ab":"Standard","st":"Stable","sv":"Medium","A":[],"N":[],"S":[]}
 {"id":"CAPEC-530","n":"Provide Counterfeit Component","ab":"Detailed","st":"Draft","sv":"High","A":[],"N":[],"S":[]}
 {"id":"CAPEC-531","n":"Hardware Component Substitution","ab":"Detailed","st":"Draft","sv":"High","A":["T1195.003"],"N":[],"S":[]}
@@ -417,7 +417,7 @@
 {"id":"CAPEC-545","n":"Pull Data from System Resources","ab":"Standard","st":"Draft","sv":null,"K":["CWE-1239","CWE-1243","CWE-1258","CWE-1266","CWE-1272","CWE-1278","CWE-1323","CWE-1330"],"A":["T1005","T1555.001"],"N":[],"S":[]}
 {"id":"CAPEC-546","n":"Incomplete Data Deletion in a Multi-Tenant Environment","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-1266","CWE-1272","CWE-284"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-547","n":"Physical Destruction of Device or Component","ab":"Standard","st":"Draft","sv":null,"A":[],"N":[],"S":[]}
-{"id":"CAPEC-548","n":"Contaminate Resource","ab":"Meta","st":"Draft","sv":"High","A":[],"N":[],"S":[]}
+{"id":"CAPEC-548","n":"Contaminate Resource","ab":"Meta","st":"Draft","sv":"High","A":[],"N":[],"S":[],"aka":["Data Spill"]}
 {"id":"CAPEC-549","n":"Local Execution of Code","ab":"Meta","st":"Stable","sv":"High","K":["CWE-829"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-550","n":"Install New Service","ab":"Detailed","st":"Draft","sv":null,"K":["CWE-284"],"A":["T1543"],"N":[],"S":[]}
 {"id":"CAPEC-551","n":"Modify Existing Service","ab":"Detailed","st":"Draft","sv":null,"K":["CWE-284","CWE-522"],"A":["T1543"],"N":[],"S":[]}
@@ -487,14 +487,14 @@
 {"id":"CAPEC-621","n":"Analysis of Packet Timing and Sizes","ab":"Detailed","st":"Draft","sv":"Low","K":["CWE-201"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-622","n":"Electromagnetic Side-Channel Attack","ab":"Detailed","st":"Draft","sv":"Low","K":["CWE-201"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-623","n":"Compromising Emanations Attack","ab":"Detailed","st":"Draft","sv":"Low","K":["CWE-201"],"A":[],"N":[],"S":[]}
-{"id":"CAPEC-624","n":"Hardware Fault Injection","ab":"Meta","st":"Stable","sv":"High","K":["CWE-1247","CWE-1248","CWE-1256","CWE-1319","CWE-1332","CWE-1334","CWE-1338","CWE-1351"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-624","n":"Hardware Fault Injection","ab":"Meta","st":"Stable","sv":"High","K":["CWE-1247","CWE-1248","CWE-1256","CWE-1319","CWE-1332","CWE-1334","CWE-1338","CWE-1351"],"A":[],"N":[],"S":[],"aka":["Side-Channel Attack"]}
 {"id":"CAPEC-625","n":"Mobile Device Fault Injection","ab":"Standard","st":"Draft","sv":null,"K":["CWE-1247","CWE-1248","CWE-1256","CWE-1319","CWE-1332","CWE-1334","CWE-1338","CWE-1351"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-626","n":"Smudge Attack","ab":"Detailed","st":"Draft","sv":null,"A":[],"N":[],"S":[]}
 {"id":"CAPEC-627","n":"Counterfeit GPS Signals","ab":"Standard","st":"Draft","sv":"High","A":[],"N":[],"S":[]}
 {"id":"CAPEC-628","n":"Carry-Off GPS Attack","ab":"Detailed","st":"Draft","sv":"High","A":[],"N":[],"S":[]}
 {"id":"CAPEC-630","n":"TypoSquatting","ab":"Detailed","st":"Draft","sv":"Medium","A":[],"N":[],"S":[]}
-{"id":"CAPEC-631","n":"SoundSquatting","ab":"Detailed","st":"Draft","sv":"Medium","A":[],"N":[],"S":[]}
-{"id":"CAPEC-632","n":"Homograph Attack via Homoglyphs","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-1007"],"A":[],"N":[],"S":[]}
+{"id":"CAPEC-631","n":"SoundSquatting","ab":"Detailed","st":"Draft","sv":"Medium","A":[],"N":[],"S":[],"aka":["Homophone Attack"]}
+{"id":"CAPEC-632","n":"Homograph Attack via Homoglyphs","ab":"Detailed","st":"Draft","sv":"Medium","K":["CWE-1007"],"A":[],"N":[],"S":[],"aka":["Homoglyph Attack"]}
 {"id":"CAPEC-633","n":"Token Impersonation","ab":"Detailed","st":"Stable","sv":"Medium","K":["CWE-1270","CWE-287"],"A":["T1134"],"N":[],"S":[]}
 {"id":"CAPEC-634","n":"Probe Audio and Video Peripherals","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-267"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-635","n":"Alternative Execution Due to Deceptive Filenames","ab":"Standard","st":"Draft","sv":"High","K":["CWE-162"],"A":["T1036.007"],"N":[],"S":[]}
@@ -518,11 +518,11 @@
 {"id":"CAPEC-653","n":"Use of Known Operating System Credentials","ab":"Standard","st":"Draft","sv":"High","K":["CWE-262","CWE-263","CWE-307","CWE-308","CWE-309","CWE-522","CWE-654"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-654","n":"Credential Prompt Impersonation","ab":"Detailed","st":"Stable","sv":"High","K":["CWE-1021"],"A":["T1548.004"],"N":[],"S":[]}
 {"id":"CAPEC-655","n":"Avoid Security Tool Identification by Adding Data","ab":"Detailed","st":"Draft","sv":"High","A":[],"N":[],"S":[]}
-{"id":"CAPEC-656","n":"Voice Phishing","ab":"Detailed","st":"Stable","sv":"High","A":[],"N":[],"S":[]}
+{"id":"CAPEC-656","n":"Voice Phishing","ab":"Detailed","st":"Stable","sv":"High","A":[],"N":[],"S":[],"aka":["Vishing","VoIP Phishing"]}
 {"id":"CAPEC-657","n":"Malicious Automated Software Update via Spoofing","ab":"Detailed","st":"Draft","sv":"High","K":["CWE-494"],"A":["T1072"],"N":[],"S":[]}
 {"id":"CAPEC-660","n":"Root/Jailbreak Detection Evasion via Hooking","ab":"Detailed","st":"Stable","sv":"Very High","K":["CWE-829"],"A":["T1055"],"N":[],"S":[]}
 {"id":"CAPEC-661","n":"Root/Jailbreak Detection Evasion via Debugging","ab":"Detailed","st":"Stable","sv":"Very High","K":["CWE-489"],"A":[],"N":[],"S":[]}
-{"id":"CAPEC-662","n":"Adversary in the Browser (AiTB)","ab":"Standard","st":"Stable","sv":"Very High","K":["CWE-300","CWE-494"],"A":["T1185"],"N":[],"S":[]}
+{"id":"CAPEC-662","n":"Adversary in the Browser (AiTB)","ab":"Standard","st":"Stable","sv":"Very High","K":["CWE-300","CWE-494"],"A":["T1185"],"N":[],"S":[],"aka":["Man in the Browser","Boy in the Browser","Man in the Mobile"]}
 {"id":"CAPEC-663","n":"Exploitation of Transient Instruction Execution","ab":"Standard","st":"Stable","sv":"Very High","K":["CWE-1037","CWE-1264","CWE-1303"],"A":[],"N":[],"S":[]}
 {"id":"CAPEC-664","n":"Server Side Request Forgery","ab":"Standard","st":"Stable","sv":"High","K":["CWE-20","CWE-918"],"A":[],"N":[["AC-4","m","iu"],["SC-7","m","iu"],["SC-7(5)","m","iu"],["SI-10","m","iu"]],"S":[]}
 {"id":"CAPEC-665","n":"Exploitation of Thunderbolt Protection Flaws","ab":"Detailed","st":"Stable","sv":"Very High","K":["CWE-1188","CWE-288","CWE-345","CWE-353","CWE-862"],"A":["T1211","T1556"],"N":[],"S":[]}

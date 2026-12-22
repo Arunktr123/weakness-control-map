@@ -9,7 +9,7 @@ It is built for agents that work with security findings. When a scanner report, 
 names a CWE or CAPEC, the agent can answer "which controls and SSDF practices apply?" in a few lines, without loading
 large reference documents into the conversation.
 
-Version 1.0.4 · built for Claude Code and claude.ai · offline · MIT licensed
+Version 1.0.5 · built for Claude Code and claude.ai · offline · MIT licensed
 
 ## Example
 
@@ -63,12 +63,12 @@ only in RA-5, and CWE and CAPEC carry no NIST taxonomy mappings. So each link ca
 
 Relations: `m` mitigates, `d` detects or verifies, `g` governs. A baseline (SP 800-53 SA-8, SA-11, SA-15, SI-2, RA-5;
 SSDF RV.1.2, RV.2.2, RV.3.1, RV.3.3) applies to every software weakness and is shown once rather than per weakness.
-Links through ATT&CK (CAPEC → ATT&CK technique → SP 800-53, from the MITRE Center for Threat-Informed Defense) are
-broad, so they appear only when you ask for them with `--expand`.
+CAPEC records list their ATT&CK techniques (MITRE's CAPEC → ATT&CK links). The broader ATT&CK → SP 800-53 chain is not
+included in this edition.
 
 This release contains 380 inferred links for a priority set of 168 weaknesses and attack
 patterns (including the CWE Top 25). They were proposed with the help of a language model and semantic search, each
-with a short rationale (`--why`); none has been reviewed yet. Treat unreviewed links as a starting point for your own analysis. The tool is a mapping aid, not a compliance attestation: no result means "not mapped here", not "not
+with a short rationale (in `data/why`); none has been reviewed yet. Treat unreviewed links as a starting point for your own analysis. The tool is a mapping aid, not a compliance attestation: no result means "not mapped here", not "not
 applicable".
 
 Coverage: 699 of 956 CWE weaknesses have SP 800-53 links and 851 have SSDF links; 558 CAPEC attack patterns, 140 of them with ATT&CK links.
@@ -79,7 +79,6 @@ Coverage: 699 of 956 CWE weaknesses have SP 800-53 links and 851 have SSDF links
 - SSDF: SP 800-218 v1.1 (2022)
 - CWE: 5.0
 - CAPEC: 3.9
-- ATT&CK->800-53: CTID Mappings Explorer, ATT&CK 16.1 (updated 04/16/2025)
 - CAPEC->ATT&CK: CAPEC 3.9 taxonomy mappings (historical, ATT&CK 12.0)
 
 ## Troubleshooting
@@ -107,7 +106,7 @@ why the link should be added, changed or removed.
 ## License
 
 The plugin's code, rules and inferred mappings are released under the [MIT License](LICENSE). The bundled reference
-data comes from MITRE CWE, CAPEC and ATT&CK, the MITRE Center for Threat-Informed Defense Mappings Explorer, and NIST
+data comes from MITRE CWE, CAPEC and ATT&CK, and NIST
 publications, each under its own terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This project is not
 affiliated with or endorsed by The MITRE Corporation or NIST. CWE, CAPEC and ATT&CK are trademarks of The MITRE
 Corporation.

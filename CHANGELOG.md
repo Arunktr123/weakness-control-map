@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5 (2026-12-22)
+
+- Smaller package to meet the plugin directory's 500 KiB text limit. The mappings, evidence codes and rationales are
+  unchanged. Removed: rule-provenance detail, the separate names index (names and aliases are now in the records),
+  records for controls that map to nothing, and the broad ATT&CK → SP 800-53 (CTID) chain.
+
 ## 1.0.4 (2026-12-22)
 
 - Packaging change requested by the plugin directory. No content or behaviour changes.

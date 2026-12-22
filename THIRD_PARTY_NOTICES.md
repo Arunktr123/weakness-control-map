@@ -10,8 +10,6 @@ What is included from each source:
   The rule-derived links are computed from CWE mitigation and detection fields; that text itself is not included.
 - **MITRE CAPEC:** attack pattern ids, names, abstraction, status, severity, related CWE ids and ATT&CK ids.
 - **MITRE ATT&CK:** technique ids and names.
-- **MITRE Center for Threat-Informed Defense, Mappings Explorer:** ATT&CK technique → NIST SP 800-53 Rev 5 links,
-  converted to per-technique control lists.
 - **NIST SP 800-53 Rev 5** (via usnistgov/oscal-content): control ids and titles.
 - **NIST SP 800-218 (SSDF) v1.1:** practice and task ids and text, and the SSDF's references to SP 800-53.
 
@@ -102,15 +100,6 @@ Source: https://attack.mitre.org/ · Terms of Use: https://attack.mitre.org/reso
 > AGENTS, AND EMPLOYEES, DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTY THAT
 > THE USE OF THE INFORMATION THEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR
 > FITNESS FOR A PARTICULAR PURPOSE.
-
-## Mappings Explorer (MITRE Center for Threat-Informed Defense)
-
-© 2024 MITRE. Approved for public release. Document number(s) CT0104.
-
-Source: https://github.com/center-for-threat-informed-defense/mappings-explorer (ATT&CK 16.1 ↔ NIST SP 800-53 Rev 5
-mappings). Licensed under the Apache License, Version 2.0; a copy is in [licenses/Apache-2.0.txt](licenses/Apache-2.0.txt).
-Modification notice: this project converted the published mapping files into per-technique lists of SP 800-53
-control ids (`data/att/`) and dropped the other fields.
 
 ## NIST SP 800-53 Rev 5 and NIST SP 800-218 (SSDF) v1.1
 
