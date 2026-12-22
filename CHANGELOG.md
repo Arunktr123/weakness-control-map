@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 (2026-12-22)
+
+- Packaging change requested by the plugin directory. No content or behaviour changes.
+
 ## 1.0.6 (2026-12-22)
 
 - The package now contains text files only, as the plugin directory requires. No content or behaviour changes.
