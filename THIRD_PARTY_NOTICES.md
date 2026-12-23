@@ -17,7 +17,7 @@ What is included from each source:
 
 ## Common Weakness Enumeration (CWE™)
 
-Copyright © 2006–2026, The MITRE Corporation. CWE, CWSS, CWRAF, and the CWE logo are trademarks of The MITRE Corporation.
+Copyright © 2006–2026, The MITRE Corporation. CWE, CWSS and CWRAF are trademarks of The MITRE Corporation.
 
 Source: https://cwe.mitre.org/ · Terms of Use: https://cwe.mitre.org/about/termsofuse.html
 
@@ -53,7 +53,7 @@ Source: https://cwe.mitre.org/ · Terms of Use: https://cwe.mitre.org/about/term
 
 ## Common Attack Pattern Enumeration and Classification (CAPEC™)
 
-Copyright © 2007–2026, The MITRE Corporation. CAPEC and the CAPEC logo are trademarks of The MITRE Corporation.
+Copyright © 2007–2026, The MITRE Corporation. CAPEC is a trademark of The MITRE Corporation.
 
 Source: https://capec.mitre.org/ · Terms of Use: https://capec.mitre.org/about/termsofuse.html
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 (2026-12-23)
+
+- Wording change in the third-party notices for the plugin directory review. No content or behaviour changes.
+
 ## 1.0.7 (2026-12-22)
 
 - Packaging change requested by the plugin directory. No content or behaviour changes.
